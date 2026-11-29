@@ -1244,7 +1244,7 @@ void local_fully_connected_q7_opt(const q7_t *pV,               // pointer to ve
     {
 		int ip_out;
         if(bias)
-            ip_out=((q31_t)(*bias++) << bias_shift) + NNOM_ROUND(out_shift);
+            ip_out=((q31_t)(*pBias++) << bias_shift) + NNOM_ROUND(out_shift);
         else
             ip_out=(q31_t)NNOM_ROUND(out_shift);
         
